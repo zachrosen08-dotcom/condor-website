@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Condor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/logo.png" alt="Condor Logo">
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="for-clubs.html">For Clubs</a>
+        <a href="about.html">About</a>
+      </div>
+      <a href="contact.html" class="btn btn-primary nav-btn">Contact Us</a>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="for-clubs.html">For Clubs</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="btn btn-primary">Contact Us</a>
+  </div>
+
+  <!-- SECTION 1: PAGE HERO -->
+  <header class="hero-page">
+    <div class="container reveal">
+      <span class="eyebrow text-gold">Get In Touch</span>
+      <h1>Let's Talk.</h1>
+      <p class="body-large" style="max-width: 520px;">If you're interested in bringing Condor to your club, we'd love to connect. Fill out the form below and a member of our team will be in touch within 24 hours.</p>
+    </div>
+  </header>
+
+  <!-- SECTION 2: CONTACT FORM -->
+  <section class="section bg-off-white">
+    <div class="container grid-2 reveal" style="grid-template-columns: 40% 60%;">
+      
+      <!-- Left Column -->
+      <div style="align-self: start;">
+        <span class="eyebrow">Why Condor</span>
+        <ul class="gold-dash-list" style="margin-top: 24px;">
+          <li style="font-family: var(--font-body); font-size: 16px; color: var(--text-dark); line-height: 2;">Exclusively for elite private clubs</li>
+          <li style="font-family: var(--font-body); font-size: 16px; color: var(--text-dark); line-height: 2;">Free for members and caddies — clubs pay one monthly fee</li>
+          <li style="font-family: var(--font-body); font-size: 16px; color: var(--text-dark); line-height: 2;">Launching in the Washington, D.C. metropolitan area</li>
+        </ul>
+        
+        <div style="margin-top: 48px;">
+          <span style="font-family: var(--font-body); font-size: 13px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.1em;">Prefer email?</span>
+          <a href="mailto:hello@condorcaddie.com" style="font-family: var(--font-display); font-size: 20px; color: var(--green-dark); display: block; margin-top: 8px;">hello@condorcaddie.com</a>
+        </div>
+      </div>
+      
+      <!-- Right Column Form -->
+      <div>
+        <div class="form-card">
+          <form action="https://formspree.io/f/REPLACE_WITH_ID" method="POST">
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Full Name <span>*</span></label>
+                <input type="text" name="name" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Title / Role <span>*</span></label>
+                <input type="text" name="role" class="form-control" placeholder="e.g. Director of Golf, General Manager" required>
+              </div>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Club Name <span>*</span></label>
+                <input type="text" name="club" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Club Location <span>*</span></label>
+                <input type="text" name="location" class="form-control" placeholder="City, State" required>
+              </div>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Email Address <span>*</span></label>
+                <input type="email" name="email" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Phone Number</label>
+                <input type="tel" name="phone" class="form-control" placeholder="Optional">
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label class="form-label">Message</label>
+              <textarea name="message" rows="5" class="form-control" placeholder="Tell us about your club and what you're looking for."></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+            <p style="text-align: center; font-size: 13px; color: var(--text-muted); margin-top: 16px;">We respond to all club inquiries within one business day.</p>
+            
+          </form>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/logo.png" alt="Condor" class="footer-logo">
+          <p class="footer-tagline">Curated Caddie Pairings. Elevated Member Experiences.</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="for-clubs.html">For Clubs</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-cta">
+          <p>Bringing Condor to your club?</p>
+          <a href="contact.html" class="btn btn-ghost">Contact Us</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2025 Condor. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
