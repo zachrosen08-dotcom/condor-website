@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join the Waitlist | Condor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/logo.png" alt="Condor Logo">
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="for-clubs.html">For Clubs</a>
+        <a href="about.html">About</a>
+        <a href="waitlist.html" class="active">Join Waitlist</a>
+      </div>
+      <a href="contact.html" class="btn btn-primary nav-btn">Contact Us</a>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="for-clubs.html">For Clubs</a>
+    <a href="about.html">About</a>
+    <a href="waitlist.html">Join Waitlist</a>
+    <a href="contact.html" class="btn btn-primary">Contact Us</a>
+  </div>
+  <!-- HERO -->
+  <header class="hero-page">
+    <div class="container reveal">
+      <span class="eyebrow text-gold">Early Access</span>
+      <h1>Join the Waitlist.</h1>
+      <p class="body-large" style="max-width: 520px; margin: 0 auto; color: rgba(255,255,255,0.85);">Condor is launching soon. Whether you're a caddie, a club member, or a club decision-maker — reserve your spot and be the first to know when we go live.</p>
+    </div>
+  </header>
+  <!-- WAITLIST FORM -->
+  <section class="section bg-off-white">
+    <div class="container reveal" style="max-width: 680px;">
+
+      <div class="form-card">
+        <form action="https://formspree.io/f/WAITLIST_FORM_ID" method="POST">
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">First Name <span>*</span></label>
+              <input type="text" name="first_name" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Last Name <span>*</span></label>
+              <input type="text" name="last_name" class="form-control" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Email Address</label>
+              <input type="email" name="email" class="form-control">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Phone Number</label>
+              <input type="tel" name="phone" class="form-control" placeholder="Optional">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">I am a... <span>*</span></label>
+            <select name="role" class="form-control" required>
+              <option value="" disabled selected>Select one</option>
+              <option value="caddie">Caddie</option>
+              <option value="member">Club Member</option>
+              <option value="club">Club / Decision-Maker</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Club Affiliation</label>
+            <input type="text" name="club" class="form-control" placeholder="Club name (optional)">
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Reserve My Spot</button>
+          <p style="text-align: center; font-size: 13px; color: var(--text-muted); margin-top: 16px;">We'll reach out as soon as Condor launches in your area.</p>
+
+        </form>
+      </div>
+
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/logo.png" alt="Condor" class="footer-logo">
+          <p class="footer-tagline">Curated Caddie Pairings. Elevated Member Experiences.</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="for-clubs.html">For Clubs</a>
+          <a href="about.html">About</a>
+          <a href="waitlist.html">Join Waitlist</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-cta">
+          <p>Bringing Condor to your club?</p>
+          <a href="contact.html" class="btn btn-ghost">Contact Us</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2025 Condor. All rights reserved.
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
