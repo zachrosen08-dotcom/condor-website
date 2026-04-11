@@ -261,6 +261,7 @@ nav.scrolled {
 .hero-logo-white {
   height: 80px;
   margin-bottom: 32px;
+  filter: brightness(0) invert(1);
 }
 
 .hero-home h1 {
@@ -499,7 +500,7 @@ footer {
   margin-bottom: 64px;
 }
 
-.footer-logo { filter: brightness(0) invert(1); height: 44px; margin-bottom: 16px; }
+.footer-logo { height: 44px; margin-bottom: 16px; }
 .footer-tagline { font-family: var(--font-display); font-size: 16px; font-style: italic; opacity: 0.8; }
 .footer-links { display: flex; flex-direction: column; gap: 12px; align-items: center; }
 .footer-links a { font-size: 14px; opacity: 0.8; transition: opacity 0.3s; }
